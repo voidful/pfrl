@@ -12,6 +12,8 @@ PFRL is a deep reinforcement learning library that implements various state-of-t
 ![Atlas](examples/atlas/assets/atlas.gif)
 ![SlimeVolley](examples/slimevolley/assets/slimevolley.gif)
 
+Start with one [agent example](examples). Record the seed, episode limit and exploration setting for both training and evaluation before comparing returns. The [example tests](examples_tests) and [unit tests](tests) cover different parts of the workflow. [Documentation](docs) · [Test settings](pytest.ini)
+
 ## Installation
 
 PFRL is tested with Python 3.7.7. For other requirements, see [requirements.txt](requirements.txt).
